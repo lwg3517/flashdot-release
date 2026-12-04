@@ -4,7 +4,7 @@ iOS 视频播放器安装包分发仓库。这里**只有安装包**，不含源
 
 ## 最新版本
 
-**1.9.7** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
+**1.9.9** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
 
 ## 安装
 未签名 IPA，需要自签后安装
