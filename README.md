@@ -4,7 +4,7 @@ iOS 视频播放器安装包分发仓库。这里**只有安装包**，不含源
 
 ## 最新版本
 
-**1.9.13** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
+**1.9.14** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
 
 ## 安装
 未签名 IPA，需要自签后安装
@@ -12,6 +12,10 @@ iOS 视频播放器安装包分发仓库。这里**只有安装包**，不含源
 声明:用于学习，自用，请勿传播。
 
 ## 更新日志
+
+### 1.9.14
+- 新增检查更新中心：查看更新内容、下载安装包（进度 / 分享安装 / TrollStore）
+- 自动检查更新：启动 / 回前台每小时最多一次，后台刷新发现新版本通知；更新源改为 GitHub 公开 release
 
 ### 1.9.13
 - 黄果域名自动同步官网地址发布页（publish.js），动态域名优先、静态兜底
