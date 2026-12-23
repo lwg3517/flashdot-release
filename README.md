@@ -4,7 +4,7 @@ iOS 视频播放器安装包分发仓库。这里**只有安装包**，不含源
 
 ## 最新版本
 
-**1.9.16** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
+**1.9.17** — [下载 IPA](https://github.com/lwg3517/flashdot-release/releases/latest)
 
 ## 安装
 未签名 IPA，需要自签后安装
@@ -12,6 +12,10 @@ iOS 视频播放器安装包分发仓库。这里**只有安装包**，不含源
 声明:用于学习，自用，请勿传播。
 
 ## 更新日志
+
+### 1.9.17
+- 修复卡密作废后狂闪、偶尔还能用的 bug
+- 作废 / 换设备立即生效（前台每 60 秒校验）
 
 ### 1.9.16
 - 卡密数据改存 Keychain：卸载重装不再丢设备绑定与卡密
